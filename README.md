@@ -41,6 +41,7 @@ and most importantly, find the beauty of the world computer!
 | **Sky Ecosystem** | Decentralized stablecoin USDS platform                             | Ethereum L1 | <https://sky.eco>              |
 | **Yearn Finance** | Yield aggregator with automated vaults                             | Ethereum L1 | <https://yearn.finance>        |
 | **Euler Finance** | Lending protocol with customizable pools                           | Ethereum L1 | <https://euler.finance>        |
+| **Bitpont Earn**  | Compare lending markets, vaults and ETH staking on Ethereum        | Ethereum L1 | <https://www.bitpont.com/earn/ethereum/> |
 | **GMX**           | Spot/perpetual trading with 100x leverage                          | Arbitrum    | <https://gmx.io>               |
 | **Matcha**        | DEX aggregator routing across 130+ sources                         | Ethereum L1 | <https://matcha.xyz>           |
 | **PoolTogether**  | No-loss prize-linked savings protocol                              | Ethereum L1 | <https://pooltogether.com>     |
